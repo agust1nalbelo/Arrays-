@@ -1,0 +1,15 @@
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\bin\Debug\net8.0\Proyecto de practica.exe
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\bin\Debug\net8.0\Proyecto de practica.deps.json
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\bin\Debug\net8.0\Proyecto de practica.runtimeconfig.json
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\bin\Debug\net8.0\Proyecto de practica.dll
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\bin\Debug\net8.0\Proyecto de practica.pdb
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\obj\Debug\net8.0\Proyecto de practica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\obj\Debug\net8.0\Proyecto de practica.AssemblyInfoInputs.cache
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\obj\Debug\net8.0\Proyecto de practica.AssemblyInfo.cs
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\obj\Debug\net8.0\Proyecto de practica.csproj.CoreCompileInputs.cache
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\obj\Debug\net8.0\Proyecto de practica.sourcelink.json
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\obj\Debug\net8.0\Proyecto de practica.dll
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\obj\Debug\net8.0\refint\Proyecto de practica.dll
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\obj\Debug\net8.0\Proyecto de practica.pdb
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\obj\Debug\net8.0\Proyecto de practica.genruntimeconfig.cache
+C:\Users\agust\OneDrive\Desktop\Tareas-Programacion\Tareas\Proyecto de practica\obj\Debug\net8.0\ref\Proyecto de practica.dll
